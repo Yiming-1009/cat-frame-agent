@@ -92,7 +92,7 @@ source venv/bin/activate        # Windows 用 venv\Scripts\activate
 pip install streamlit opencv-python numpy pillow imagehash cn_clip torch openai
 
 # 4. 配置 API Key
-#    在 utils.py 顶部把 QWEN_KEY 换成你自己的阿里云百炼 Key
+#    在 utils.py 顶部把 QWEN_KEY 换成你自己的 OpenAI的 Key
 
 # 5. 启动
 streamlit run app.py
