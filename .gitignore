@@ -1,5 +1,6 @@
 venv/
 utils.py
+test_qwen.py
 memory.json
 uploads/
 exports/
@@ -18,3 +19,4 @@ check.py
 check2.py
 show_db.py
 show_utils.py
+test_qwen.py
